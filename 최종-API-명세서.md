@@ -13,6 +13,7 @@
 | `_id` |친구 별 아이디 값 | `String` | |
 | `name` | 친구 이름 | `String` | |
 | `part` | 파트 이름 | `String` | |
+| `ybob` | yb, ob 여부 | `String` | |
 | `mbti` | 친구 mbti | `String` | |
 | `image` | 사진 저장 주소 | `String` | |
 | `place` | 처음 만난 장소 | `String` | |  
@@ -35,6 +36,7 @@
                             "_id": "60a95efd92211d063d7423d2",
                             "name": "채정아2",
                             "part": "서버",
+                            "ybob": "yb",
                             "mbti": "entp",
                             "image": "s3~",
                             "place": "홍대",
@@ -47,6 +49,7 @@
                             "_id": "60a9597a2676b5496a7ed218",
                             "name": "정석현",
                             "part": "서버",
+                            "ybob" : "ob",
                             "mbti": "entp",
                             "image": "s3~",
                             "place": "홍대",
@@ -60,6 +63,7 @@
                             "_id": "60a9596a2676b5496a7ed217",
                             "name": "채정아",
                             "part": "서버",
+                            "ybob": "ob",
                             "mbti": "entp",
                             "image": "s3~",
                             "place": "홍대",
@@ -104,6 +108,7 @@
 | `_id` |친구 별 아이디 값 | `String` | |
 | `name` | 친구 이름 | `String` | |
 | `part` | 파트 이름 | `String` | |
+| `ybob` | yb, ob 여부 | `String` | |
 | `mbti` | 친구 mbti | `String` | |
 | `image` | 사진 저장 주소 | `String` | |
 | `place` | 처음 만난 장소 | `String` | |  
@@ -119,6 +124,7 @@
     "_id": "60a95efd92211d063d7423d2",
     "name": "채정아2",
     "part": "서버",
+    "ybob" : "yb",
     "mbti": "entp",
     "image": "s3~",
     "place": "홍대",
@@ -150,6 +156,7 @@
 | `_id` |친구 별 아이디 값 | `String` | |
 | `name` | 친구 이름 | `String` | |
 | `part` | 파트 이름 | `String` | |
+| `ybob` | yb, ob 여부 | `String` | |
 | `mbti` | 친구 mbti | `String` | |
 | `image` | 사진 저장 주소 | `String` | |
 | `place` | 처음 만난 장소 | `String` | |  
@@ -163,7 +170,8 @@
 ```
 {
 	"name" : "채정아",
-	"part" : "서버", 
+	"part" : "서버",
+        "ybob" : "ob", 
 	"mbti" : "entp",
 	"image" : "s3~",
 	"place" : "홍대",
