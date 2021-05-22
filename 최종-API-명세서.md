@@ -26,57 +26,37 @@
 ```
 {
     "success": true,
-    "data": {
+    "list": {
+        "_id": "60a9596a2676b5496a7ed216",
         "FreindsList": [
-            [
-                {
-                    "_id": "60a9596a2676b5496a7ed216",
-                    "friendsList": [
-                        {
-                            "_id": "60a95efd92211d063d7423d2",
-                            "name": "채정아2",
-                            "part": "서버",
-                            "ybob": "yb",
-                            "mbti": "entp",
-                            "image": "s3~",
-                            "place": "홍대",
-                            "face": "너구리",
-                            "banmo": true,
-                            "answer1": "쌓여있다",
-                            "answer2": "낮코"
-                        },
-                        {
-                            "_id": "60a9597a2676b5496a7ed218",
-                            "name": "정석현",
-                            "part": "서버",
-                            "ybob" : "ob",
-                            "mbti": "entp",
-                            "image": "s3~",
-                            "place": "홍대",
-                            "face": "너구리",
-                            "banmo": true,
-                            "answer1": "쌓여있다",
-                            "answer2": "낮코",
-                            "tmi": "gdgd"
-                        },
-                        {
-                            "_id": "60a9596a2676b5496a7ed217",
-                            "name": "채정아",
-                            "part": "서버",
-                            "ybob": "ob",
-                            "mbti": "entp",
-                            "image": "s3~",
-                            "place": "홍대",
-                            "face": "너구리",
-                            "banmo": true,
-                            "answer1": "쌓여있다",
-                            "answer2": "낮코",
-                            "tmi": null
-                        }
-                    ],
-                    "__v": 2
-                }
-            ]
+           {
+                "_id": "60a9773e5a425d06ededc708",
+                "name": "kangmin",
+                "part": "Android",
+                "ybob": "YB",
+                "mbti": "esfj",
+                "image": "src",
+                "place": "hongdae",
+                "face": "pikachu",
+                "banmo": true,
+                "answer1": "철이 없었죠... 체크셔츠가 많으면 코딩을 잘 할 수 있을거라 생각한게..",
+                "answer2": "나는 부엉부엉 부엉이 밤코",
+                "tmi": "src"
+            },
+            {
+                "_id": "60a96f599d474f68170ca955",
+                "name": "이은솔",
+                "part": "기획",
+                "ybob": "ob",
+                "mbti": "esfp",
+                "image": "s3~",
+                "place": "홍대",
+                "face": "너구리",
+                "banmo": true,
+                "answer1": "계획하는 일이 세상에서 제일 재밌어",
+                "answer2": "앱잼...무셔... 앱잼... 몰라... TI도 조아......",
+                "tmi": "열정 넘치는 언니!"
+            }
         ]
     }
 }
