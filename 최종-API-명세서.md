@@ -5,8 +5,23 @@
 1.Request-Header
 ```
 `Content-Type` : `application/json`
-```   
-2. Response-Body 성공   
+``` 
+2. 응답 바디   
+
+| key | 설명 | 타입 | 비고 |
+|---|:---:|---:|---:|   
+| `_id` |친구 별 아이디 값 | `String` | |
+| `name` | 친구 이름 | `String` | |
+| `part` | 파트 이름 | `String` | |
+| `mbti` | 친구 mbti | `String` | |
+| `image` | 사진 저장 주소 | `String` | |
+| `place` | 처음 만난 장소 | `String` | |  
+| `face` | 닮은꼴 | `String` | |
+| `banmo` | 반말 모드 했는지 여부 | `Boolean` | |
+| `answer1` | 파트별 질문 답변 1 | `String` | |
+| `answer2` | 파트별 질문 답변 2 | `String` | |   
+| `tmi` | tmi 질문 답변 | `String` | Null 가능 |     
+3. Response-Body 성공   
 ```
 {
     "success": true,
@@ -62,7 +77,7 @@
     }
 }
 ```  
-3. 실패   
+4. 실패   
 ```
 {
     "success": false,
@@ -80,9 +95,25 @@
 ```     
 2. Request-Params   
 ```
-`id` : `Integer` , friends Primary Key
+`id` : `String` , friends Primary Key
 ```
-3. Response-Body(성공)   
+3. 응답 바디   
+
+| key | 설명 | 타입 | 비고 |
+|---|:---:|---:|---:|   
+| `_id` |친구 별 아이디 값 | `String` | |
+| `name` | 친구 이름 | `String` | |
+| `part` | 파트 이름 | `String` | |
+| `mbti` | 친구 mbti | `String` | |
+| `image` | 사진 저장 주소 | `String` | |
+| `place` | 처음 만난 장소 | `String` | |  
+| `face` | 닮은꼴 | `String` | |
+| `banmo` | 반말 모드 했는지 여부 | `Boolean` | |
+| `answer1` | 파트별 질문 답변 1 | `String` | |
+| `answer2` | 파트별 질문 답변 2 | `String` | |   
+| `tmi` | tmi 질문 답변 | `String` | |       
+ 
+4. Response-Body(성공)   
 ```
 {
     "_id": "60a95efd92211d063d7423d2",
@@ -98,7 +129,7 @@
     "tmi" : "~~~"
 }
 ```   
-4. 실패   
+5. 실패   
 ```
 {
     "success": false,
@@ -111,8 +142,24 @@
 1.Request-Header
 ```
 `Content-Type` : `application/json`
-```   
-2. Request-Body   
+``` 
+2. 요청 바디     
+
+| key | 설명 | 타입 | 비고 |
+|---|:---:|---:|---:|   
+| `_id` |친구 별 아이디 값 | `String` | |
+| `name` | 친구 이름 | `String` | |
+| `part` | 파트 이름 | `String` | |
+| `mbti` | 친구 mbti | `String` | |
+| `image` | 사진 저장 주소 | `String` | |
+| `place` | 처음 만난 장소 | `String` | |  
+| `face` | 닮은꼴 | `String` | |
+| `banmo` | 반말 모드 했는지 여부 | `Boolean` | |
+| `answer1` | 파트별 질문 답변 1 | `String` | |
+| `answer2` | 파트별 질문 답변 2 | `String` | |   
+| `tmi` | tmi 질문 답변 | `String` | Null 가능 |        
+
+3. Request-Body   
 ```
 {
 	"name" : "채정아",
@@ -127,7 +174,7 @@
 	"tmi" : "~" or null
 }
 ```
-3. Response-Body (성공)   
+4. Response-Body (성공)   
 ```
 {
 	"status" :200,
@@ -135,7 +182,7 @@
 	"messsage" : "프로필 저장 성공"
 }
 ```
-4. 실패   
+5. 실패   
 ```
 {
     "success": false,
